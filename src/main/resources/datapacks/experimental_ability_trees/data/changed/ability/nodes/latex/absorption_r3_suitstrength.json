@@ -2,10 +2,14 @@
 	"parent": "changed:latex/absorption",
 	"titleId": "changed.ability_tree.latex.grab.r3_suitstrength",
 	"flavorId": "changed.ability_tree.latex.grab.r3_suitstrength.flavor",
-    "display": { "icon": "changed:textures/gui/nodes/depth_compression.png", "numeral": 2 },
+    "display": { "icon": "changed:textures/gui/nodes/depth_compression.png", "numeral": 1 },
 	"price": {
-		"levels": 2,
-		"groupDiscountLevels": -1
+		"levels": 3,
+		"groupDiscountLevels": -1,
+		"items": [{
+			"item": "minecraft:slime_ball",
+			"groupDiscounted": true
+		}]
 	},
 
 	"acquiredEEffects": [

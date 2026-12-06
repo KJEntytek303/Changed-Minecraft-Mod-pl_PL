@@ -9,8 +9,12 @@
     "numeral": 3
   },
 	"price": {
-		"levels": 3,
-		"groupDiscountLevels": -1
+		"levels": 30,
+		"items": [{
+			"item": "minecraft:nether_star",
+			"groupDiscounted": true
+		}]
+
 	},
 	"acquiredEffects": [
 		{

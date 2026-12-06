@@ -4,8 +4,12 @@
 	"flavorId": "changed.ability_tree.latex.replication.r5_suitstrength.flavor",
     "display": { "icon": "changed:textures/gui/nodes/depth_compression.png", "numeral": 3 },
 	"price": {
-		"levels": 2,
-		"groupDiscountLevels": -1
+		"levels": 25,
+		"groupDiscountLevels": -1,
+		"items": [{
+			"item": "minecraft:slime_block",
+			"groupDiscounted": false
+		}]
 	},
 
 	"acquiredEffects": [

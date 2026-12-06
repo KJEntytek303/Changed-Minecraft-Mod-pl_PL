@@ -2,10 +2,10 @@
 	"parent": "changed:latex/replication_r3_tf",
 	"titleId": "changed.ability_tree.latex.grab.r4_tf",
 	"flavorId": "changed.ability_tree.latex.grab.r4_tf.flavor",
-    "display": { "icon": "changed:textures/abilities/switch_transfur_mode_replication.png", "numeral": 2 },
+    "display": { "icon": "changed:textures/abilities/switch_transfur_mode_replication.png", "numeral": 3 },
 	"price": {
-		"levels": 2,
-		"groupDiscountLevels": -1
+		"levels": 5,
+		"groupDiscountLevels": -2
 	},
 
 	"acquiredEffects": [

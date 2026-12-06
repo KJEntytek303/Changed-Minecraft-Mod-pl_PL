@@ -9,8 +9,8 @@
   },
 
 	"price": {
-		"levels": 2,
-		"groupDiscountLevels": -1
+		"levels": 5,
+		"groupDiscountLevels": -2
 	},
 	"acquiredEffects": [
 		{

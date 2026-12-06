@@ -2,17 +2,23 @@
 	"parent": "changed:latex/general_r3_hp",
 	"titleId": "changed.ability_tree.latex.general.r4.atkspd",
 	"flavorId": "changed.ability_tree.latex.general.r4.atkspd.flavor",
-  "display": { "icon": { "item": "minecraft:iron_sword" }, "numeral": 3},
+	"display": {
+		"icon": { "item": "minecraft:golden_sword" },
+		"frame": "strong"
+  },
 	"price": {
-		"levels": 3,
-		"groupDiscountLevels": -1
+		"levels": 10,
+		"groupDiscountLevels": -4,
+		"items": [{
+			"item": "minecraft:sugar",
+			"groupDiscounted": false
+		}]
 	},
 	"acquiredEffects": [
 		{
 			"type": "changed:attribute_modifier",
 			"attribute": "minecraft:generic.attack_speed",
-			"method": "add",
-			"factor": 0.15
+			"factor": 0.1
 		}
 	]
 }

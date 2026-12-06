@@ -5,7 +5,11 @@
     "display": { "icon": "changed:textures/abilities/switch_transfur_mode_replication.png", "numeral": 2 },
 	"price": {
 		"levels": 2,
-		"groupDiscountLevels": -1
+		"groupDiscountLevels": -1,
+		"items": [{
+			"item": "changed:latex_base",
+			"groupDiscounted": true
+		}]
 	},
 
 	"acquiredEffects": [

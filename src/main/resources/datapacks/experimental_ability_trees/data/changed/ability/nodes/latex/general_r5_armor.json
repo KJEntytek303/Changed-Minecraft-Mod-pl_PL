@@ -4,12 +4,22 @@
 	"flavorId": "changed.ability_tree.latex.general.r5.armor.flavor",
   "display": {
     "icon": { "item": "minecraft:netherite_chestplate" },
-    "numeral": 3,
+    "numeral": 4,
     "frame": "strong"
   },
 	"price": {
-		"levels": 3,
-		"groupDiscountLevels": -1
+		"levels": 20,
+		"groupDiscountLevels": -1,
+		"items": [
+			{
+				"item": "minecraft:diamond_chestplate",
+				"groupDiscounted": true
+			},
+			{
+				"item": "minecraft:golden_apple",
+				"groupDiscounted": false
+			}
+		]
 	},
 	"acquiredEffects": [
 		{

@@ -2,10 +2,13 @@
 	"parent": "changed:latex/replication_r4_tf",
 	"titleId": "changed.ability_tree.latex.grab.r5_tf",
 	"flavorId": "changed.ability_tree.latex.grab.r5_tf.flavor",
-    "display": { "icon": "changed:textures/abilities/switch_transfur_mode_replication.png", "numeral": 2 },
+    "display": { "icon": "changed:textures/abilities/switch_transfur_mode_replication.png", "numeral": 4 },
 	"price": {
-		"levels": 2,
-		"groupDiscountLevels": -1
+		"levels": 30,
+		"items": [{
+			"item": "minecraft:nether_star",
+			"groupDiscounted": true
+		}]
 	},
 
 	"acquiredEffects": [

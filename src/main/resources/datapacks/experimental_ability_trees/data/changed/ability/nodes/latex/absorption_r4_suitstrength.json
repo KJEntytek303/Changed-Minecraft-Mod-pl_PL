@@ -4,8 +4,8 @@
 	"flavorId": "changed.ability_tree.latex.replication.r4_suitstrength.flavor",
     "display": { "icon": "changed:textures/gui/nodes/depth_compression.png", "numeral": 2 },
 	"price": {
-		"levels": 2,
-		"groupDiscountLevels": -1
+		"levels": 5,
+		"groupDiscountLevels": -2
 	},
 
 	"missingEffects": [
